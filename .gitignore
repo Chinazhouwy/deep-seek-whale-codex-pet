@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+INSTALL.md
+final/spritesheet.png
+qa/run-summary.json
+
+# Keep generated release artifacts in the repo intentionally:
+# - deep-seek-whale-codex-pet.zip
+# - final/spritesheet.webp
+# - final/validation.json
+# - package/deep-seek-whale-codex-pet/spritesheet.webp
+# - qa/contact-sheet.png
+# - qa/previews/*.gif
